@@ -1,7 +1,91 @@
 {
-  "epoch": 1,
+  "epoch": 2,
   "base_url": "https://brio-labs.github.io/sillage-store/v1",
   "extensions": [
+    {
+      "id": "ascii-table",
+      "name": "ASCII Table",
+      "summary": "Look up ASCII characters, decimal, hex, and binary codes.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "ascii-table-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "clipboard.paste"
+      ]
+    },
+    {
+      "id": "base64",
+      "name": "Base64 Encode & Decode",
+      "summary": "Encode and decode Base64 strings interactively.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "base64-1.sillage-plugin",
+      "permissions": [
+        "clipboard.read",
+        "clipboard.write",
+        "clipboard.paste"
+      ]
+    },
+    {
+      "id": "bash-reference",
+      "name": "Bash Command Reference",
+      "summary": "Search common Bash commands, flags, and examples.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "bash-reference-1.sillage-plugin",
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "change-case",
+      "name": "Change Case",
+      "summary": "Convert text between camelCase, snake_case, kebab-case, Title Case, and more.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "change-case-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
+    },
+    {
+      "id": "chmod-calculator",
+      "name": "Chmod Calculator",
+      "summary": "Calculate Unix octal and symbolic file permissions.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "chmod-calculator-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "color-codes",
+      "name": "Search Color Codes",
+      "summary": "Search ANSI and web color codes with instant copy.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "color-codes-1.sillage-plugin",
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
     {
       "id": "color-scale",
       "name": "Create Color Scale",
@@ -11,7 +95,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "color-scale-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "copy-label",
@@ -22,7 +108,10 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "copy-label-1.sillage-plugin",
-      "permissions": ["clipboard.write", "storage"]
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
     },
     {
       "id": "counter-list",
@@ -33,7 +122,36 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "counter-list-1.sillage-plugin",
-      "permissions": ["storage", "clipboard.write"]
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "cron-expression",
+      "name": "Cron Expression",
+      "summary": "Inspect and explain cron schedules in human-readable form.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "cron-expression-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "css-clamp",
+      "name": "CSS Clamp Calculator",
+      "summary": "Calculate responsive CSS clamp() values in pixels.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "css-clamp-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "daily-brief",
@@ -44,7 +162,21 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "daily-brief-1.sillage-plugin",
-      "permissions": ["network.get", "clipboard.write"]
+      "permissions": [
+        "network.get",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "diff-checker",
+      "name": "Diff Checker",
+      "summary": "Compare two text blocks side by side and inspect differences.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "diff-checker-1.sillage-plugin",
+      "permissions": []
     },
     {
       "id": "encode-component",
@@ -55,7 +187,23 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "encode-component-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "epoch-converter",
+      "name": "Epoch Converter",
+      "summary": "Convert Unix timestamps in seconds or milliseconds to UTC dates.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "epoch-converter-1.sillage-plugin",
+      "permissions": [
+        "clipboard.read",
+        "clipboard.write"
+      ]
     },
     {
       "id": "exchange-rates",
@@ -66,7 +214,10 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "exchange-rates-1.sillage-plugin",
-      "permissions": ["network.get", "clipboard.write"]
+      "permissions": [
+        "network.get",
+        "clipboard.write"
+      ]
     },
     {
       "id": "gallery",
@@ -77,7 +228,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "gallery-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "github-profile",
@@ -88,7 +241,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "github-profile-1.sillage-plugin",
-      "permissions": ["github.profile"]
+      "permissions": [
+        "github.profile"
+      ]
     },
     {
       "id": "issue-title",
@@ -99,7 +254,23 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "issue-title-1.sillage-plugin",
-      "permissions": ["storage", "clipboard.write"]
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "json-format",
+      "name": "JSON Format",
+      "summary": "Format, validate, and copy JSON payloads.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "json-format-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "label-workflow",
@@ -110,7 +281,35 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "label-workflow-1.sillage-plugin",
-      "permissions": ["clipboard.write", "storage"]
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
+    },
+    {
+      "id": "markdown-reference",
+      "name": "Markdown Syntax Reference",
+      "summary": "Quick searchable reference for Markdown formatting and syntax.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "markdown-reference-1.sillage-plugin",
+      "permissions": []
+    },
+    {
+      "id": "mime-types",
+      "name": "MIME Types",
+      "summary": "Search file extensions and corresponding HTTP MIME types.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "mime-types-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
     },
     {
       "id": "palette",
@@ -121,7 +320,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "palette-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "paper-sizes",
@@ -132,7 +333,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "paper-sizes-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "quote-lines",
@@ -143,7 +346,10 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "quote-lines-1.sillage-plugin",
-      "permissions": ["storage", "clipboard.write"]
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
     },
     {
       "id": "rate-watch",
@@ -154,7 +360,81 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "rate-watch-1.sillage-plugin",
-      "permissions": ["network.get", "clipboard.write"]
+      "permissions": [
+        "network.get",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "regex-cheatsheet",
+      "name": "Regex Reference",
+      "summary": "Search common regular expression patterns and copy them.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "regex-cheatsheet-1.sillage-plugin",
+      "permissions": [
+        "storage"
+      ]
+    },
+    {
+      "id": "search-easings",
+      "name": "Search Easings",
+      "summary": "Browse CSS and animation easing curves and copy cubic-bezier values.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "search-easings-1.sillage-plugin",
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "slugify",
+      "name": "Slugify",
+      "summary": "Convert titles and phrases into clean URL-safe slugs.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "slugify-1.sillage-plugin",
+      "permissions": [
+        "selection.read",
+        "clipboard.read",
+        "clipboard.write",
+        "clipboard.paste"
+      ]
+    },
+    {
+      "id": "sql-format",
+      "name": "SQL Formatter",
+      "summary": "Format SQL queries cleanly and copy to clipboard.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "sql-format-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "strftime-reference",
+      "name": "Strftime Reference",
+      "summary": "Search strftime date and time format specifiers.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "strftime-reference-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "clipboard.paste",
+        "browser.open"
+      ]
     },
     {
       "id": "task-inbox",
@@ -165,7 +445,10 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "task-inbox-1.sillage-plugin",
-      "permissions": ["storage", "clipboard.write"]
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
     },
     {
       "id": "text-stats",
@@ -176,7 +459,9 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "text-stats-1.sillage-plugin",
-      "permissions": ["clipboard.write"]
+      "permissions": [
+        "clipboard.write"
+      ]
     },
     {
       "id": "time-marker",
@@ -187,7 +472,66 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "time-marker-1.sillage-plugin",
-      "permissions": ["storage", "clipboard.write"]
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "timezone-buddy",
+      "name": "Timezone Buddy",
+      "summary": "Compare current times across world timezones.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "timezone-buddy-1.sillage-plugin",
+      "permissions": [
+        "storage",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "url-encode",
+      "name": "URL Tools Encode",
+      "summary": "Encode clipboard or input text into URL-safe format.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "url-encode-1.sillage-plugin",
+      "permissions": [
+        "clipboard.read",
+        "clipboard.write"
+      ]
+    },
+    {
+      "id": "url-parse",
+      "name": "URL Parser",
+      "summary": "Break down URLs into protocol, host, path, and query parameters.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "url-parse-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
+    },
+    {
+      "id": "uuid-generator",
+      "name": "UUID Generator",
+      "summary": "Generate UUID v4 values with copy and local history.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "uuid-generator-1.sillage-plugin",
+      "permissions": [
+        "clipboard.write",
+        "storage"
+      ]
     },
     {
       "id": "web-guide",
@@ -198,7 +542,10 @@
       "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
       "sequence": 1,
       "package": "web-guide-1.sillage-plugin",
-      "permissions": ["browser.open", "clipboard.write"]
+      "permissions": [
+        "browser.open",
+        "clipboard.write"
+      ]
     }
   ]
 }
