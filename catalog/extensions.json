@@ -1,0 +1,204 @@
+{
+  "epoch": 1,
+  "base_url": "https://brio-labs.github.io/sillage-store/v1",
+  "extensions": [
+    {
+      "id": "color-scale",
+      "name": "Create Color Scale",
+      "summary": "Generate accessible color ramps and copy hex swatches.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "color-scale-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "copy-label",
+      "name": "Copy Numbered Label",
+      "summary": "Copy auto-incrementing prefixed labels to your clipboard.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "copy-label-1.sillage-plugin",
+      "permissions": ["clipboard.write", "storage"]
+    },
+    {
+      "id": "counter-list",
+      "name": "Counter List",
+      "summary": "Track persistent named counters with quick keyboard increments.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "counter-list-1.sillage-plugin",
+      "permissions": ["storage", "clipboard.write"]
+    },
+    {
+      "id": "daily-brief",
+      "name": "Daily Brief",
+      "summary": "Fetch a daily piece of advice and a random fact over reviewed HTTPS.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "daily-brief-1.sillage-plugin",
+      "permissions": ["network.get", "clipboard.write"]
+    },
+    {
+      "id": "encode-component",
+      "name": "Encode URL Component",
+      "summary": "Percent-encode text for query parameters with confirmation preview.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "encode-component-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "exchange-rates",
+      "name": "Convert Currency",
+      "summary": "Convert currencies using live European Central Bank exchange rates.",
+      "category": "Finance",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "exchange-rates-1.sillage-plugin",
+      "permissions": ["network.get", "clipboard.write"]
+    },
+    {
+      "id": "gallery",
+      "name": "Grid Gallery",
+      "summary": "Browse bundled visual assets and glyphs in a searchable grid.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "gallery-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "github-profile",
+      "name": "My GitHub Profile",
+      "summary": "Sign in via GitHub Device Flow and inspect your profile.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "github-profile-1.sillage-plugin",
+      "permissions": ["github.profile"]
+    },
+    {
+      "id": "issue-title",
+      "name": "Copy Issue Title",
+      "summary": "Format and copy structured issue titles with persistent templates.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "issue-title-1.sillage-plugin",
+      "permissions": ["storage", "clipboard.write"]
+    },
+    {
+      "id": "label-workflow",
+      "name": "Label Workshop",
+      "summary": "Create, validate, and manage structured workflow labels.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "label-workflow-1.sillage-plugin",
+      "permissions": ["clipboard.write", "storage"]
+    },
+    {
+      "id": "palette",
+      "name": "Palette Notebook",
+      "summary": "Explore curated color palettes with notes and instant hex copy.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "palette-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "paper-sizes",
+      "name": "Compare Paper Sizes",
+      "summary": "Look up ISO, ANSI, and print paper dimensions in mm and inches.",
+      "category": "Design",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "paper-sizes-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "quote-lines",
+      "name": "Quote Lines",
+      "summary": "Prefix and format multiline text blocks for Markdown or email.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "quote-lines-1.sillage-plugin",
+      "permissions": ["storage", "clipboard.write"]
+    },
+    {
+      "id": "rate-watch",
+      "name": "Browse Euro Rates",
+      "summary": "Inspect live Euro exchange rates on demand via Frankfurter API.",
+      "category": "Finance",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "rate-watch-1.sillage-plugin",
+      "permissions": ["network.get", "clipboard.write"]
+    },
+    {
+      "id": "task-inbox",
+      "name": "Task Inbox",
+      "summary": "Capture, filter, complete, and manage quick local inbox tasks.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "task-inbox-1.sillage-plugin",
+      "permissions": ["storage", "clipboard.write"]
+    },
+    {
+      "id": "text-stats",
+      "name": "Count Text",
+      "summary": "Count characters, words, lines, and UTF-8 bytes in real time.",
+      "category": "Utilities",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "text-stats-1.sillage-plugin",
+      "permissions": ["clipboard.write"]
+    },
+    {
+      "id": "time-marker",
+      "name": "Time Marker",
+      "summary": "Record timestamped markers and copy elapsed intervals.",
+      "category": "Productivity",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "time-marker-1.sillage-plugin",
+      "permissions": ["storage", "clipboard.write"]
+    },
+    {
+      "id": "web-guide",
+      "name": "HTTP Reference",
+      "summary": "Quick reference for HTTP methods and status codes with MDN links.",
+      "category": "Developer Tools",
+      "publisher": "brio-labs",
+      "publisher_key": "8233f24b8a57ebc7d51b78131e93fad96791564b60f62b4ff4a1820056bacf18",
+      "sequence": 1,
+      "package": "web-guide-1.sillage-plugin",
+      "permissions": ["browser.open", "clipboard.write"]
+    }
+  ]
+}
